@@ -21,10 +21,10 @@ Questions:
  - The post will not be visible in the original topic.
  - The quote box will be the same as it was before post deletion.
  - Open full post will display the current revision, showing no other revision.
-2) A central administration button for space saving, which can make posts with given date range to remove other data than the quoted text.
+2. A central administration button for space saving, which can make posts with given date range to remove other data than the quoted text.
 - This requires to list all the rows (documents) using that post, and then find which lines are unused.
 - This can be done in two steps:
  1. Calculation step, showing how much space will free.
  2. The actual removal, where the results of the calculation will be saved, so no recalculation is needed before launching the cleaner.
 - For a cleaned quote, there will be no display full topic button.
-3) Alternative to the cleanup may be an option that replaces all the post id's to archive id's, where maintainer bot will weekly archive posts older than x months to another db partition (needs here research how NOSQL handles partitioning and whether is good idea).
+3. Alternative to the cleanup may be an option that replaces all the post id's to archive id's, where maintainer bot will weekly archive posts older than x months to another db partition (needs here research how NOSQL handles partitioning and whether is good idea).
